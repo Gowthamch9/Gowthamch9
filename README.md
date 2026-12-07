@@ -3,7 +3,7 @@
 PhD student in Information Science (Data Science) at the **University of North Texas**.
 I am currently auditing **explainable-AI recourse in finance**: when a credit model rejects someone and suggests what to change, are those recommendations actually feasible, stable, and equally achievable across groups?
 
-Before the PhD: 2+ years as a data engineer (streaming financial data) and data analyst.
+Before the PhD: 2 years as a data engineer (streaming financial data).
 **Seeking Summer 2027 internships in ML / data science.**
 
 ### Research
